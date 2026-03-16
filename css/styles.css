@@ -1,0 +1,123 @@
+/* Reset */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+
+  font-family: "Fustat", sans-serif;
+  font-size: 16px;
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../assets/Fondo.jpg);
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Layout */
+
+main {
+  text-align: center;
+}
+
+header {
+  margin-bottom: 3rem;
+}
+
+/* Typography */
+
+.nombre,
+.profesion {
+  font-family: "Besley", serif;
+}
+
+.nombre {
+  margin: 0;
+  font-size: 4rem;
+  color: #fff;
+}
+
+.profesion {
+  font-size: 3rem;
+  color: #c1121f;
+}
+
+/* Logo */
+
+.logo {
+  width: 200px;
+  aspect-ratio: 1 / 1;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+}
+
+/* Links */
+
+.link {
+  display: block;
+
+  width: 100%;
+  max-width: 700px;
+
+  margin: 0 auto 20px;
+  padding: 10px;
+
+  border: 1px solid black;
+  border-radius: 10px;
+
+  color: #fff;
+  text-decoration: none;
+
+  box-shadow: 5px 5px 0 black;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.link:last-child {
+  margin-bottom: 0;
+}
+
+.link:hover {
+  transform: translate(5px, 5px);
+}
+
+/* Link colors */
+
+.link:first-child {
+  background-color: #264653;
+}
+
+.link:nth-child(2) {
+  background-color: #2a9d8f;
+}
+
+.link:nth-child(3) {
+  background-color: #e9c46a;
+}
+
+.link:nth-child(4) {
+  background-color: #f4a261;
+}
+
+.link:nth-child(5) {
+  background-color: #e76f51;
+}
